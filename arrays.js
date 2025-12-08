@@ -12,3 +12,5 @@ console.log(frutas[frutas.length - 1]);
 
 console.log(numeros);
 console.log(mista);
+
+
