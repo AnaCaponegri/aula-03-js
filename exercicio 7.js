@@ -12,8 +12,6 @@ const produtos = [
 ];
 
 function produtosCarosDisponiveis(produtos) {
-    // Usa FILTER porque queremos excluir os baratos e os sem estoque
-    // Regra: Preço maior que 300 E (&&) Estoque maior que 0
     return produtos.filter(produto => produto.preco > 300 && produto.estoque > 0);
 }
 
