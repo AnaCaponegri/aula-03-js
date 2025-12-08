@@ -19,6 +19,7 @@ function filtrarPorCategoria(produtos, categoria) {
 console.log("=== EXERCÍCIO 1 ===");
 const eletronicos = filtrarPorCategoria(produtos, "eletrônicos");
 console.log(`Eletrônicos encontrados: ${eletronicos.length}`);
+console.log(eletronicos.map(p => p.nome));
 
 function produtosDisponiveis(produtos) {
     return produtos.filter(produto => produto.estoque > 0);
